@@ -1,0 +1,42 @@
+timestamp,customer_name,question,answer,source
+2026-12-08T12:07:57+05:30,Jordan Lee,What is multifactor authentication?,"Multi-factor authentication (MFA), also known as two-factor authentication (2FA), is an electronic authentication method that enhances security by requiring a user to present two or more distinct types of evidence (or factors) for verification. These factors can include something the user knows (like a password), something the user has (like a security token or smartphone), and something inherent to the user (like a fingerprint or facial recognition). MFA aims to ensure that access to systems and data is secure, reducing the risk of unauthorized access and cyber threats.
+
+For more detailed information, you can refer to the following sources:
+- [Wikipedia: Multi-factor authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
+- [Microsoft Security: What Is Multifactor Authentication (MFA)?](https://www.microsoft.com/en-us/security/business/security-101/what-is-multifactor-authentication-mfa)
+- [IBM: What is MFA (multifactor authentication)?](https://www.ibm.com/think/topics/multi-factor-authentication)",web_fallback
+2026-12-08T12:20:42+05:30,Alex Morgan,"If I cancel today, when does my access end?",Customers can cancel a monthly subscription from Account Settings > Billing > Cancel plan. Access continues until the end of the paid billing period. Cancellation stops the next renewal; it does not automatically refund the current period.,company_policy
+2026-12-08T12:22:42+05:30,Alex Morgan,What is multifactor authentication?,"Multifactor authentication (MFA), also known as two-factor authentication (2FA), is an electronic authentication method that requires a user to provide two or more distinct types of evidence (or factors) to gain access to a website or application. These factors typically fall into three categories:
+
+1. **Knowledge** - Something the user knows, like a password.
+2. **Possession** - Something the user has, such as a security token or smartphone.
+3. **Inherence** - Something the user is, which refers to biometric data such as fingerprints or facial recognition.
+
+MFA adds an extra layer of security, making it harder for unauthorized individuals to gain access simply by stealing a password.
+
+For more details, you can refer to the following sources:
+- [Wikipedia on Multi-factor Authentication](https://en.wikipedia.org/wiki/Multi-factor_authentication)
+- [Microsoft Security on Multifactor Authentication](https://www.microsoft.com/en-us/security/business/security-101/what-is-multifactor-authentication-mfa)
+- [IBM on Multifactor Authentication](https://www.ibm.com/think/topics/multi-factor-authentication)",web_fallback
+2026-12-08T13:01:35+05:30,John,phishing mail,"Phishing emails are designed to steal personal information by pretending to be from legitimate sources. Common signs of phishing emails include:
+
+- Suspicious senders
+- Urgent requests
+- Generic greetings
+- Unexpected attachments
+- Requests for sensitive information
+
+For more details, you can refer to the source [here](https://www.microsoft.com/en-us/security/business/security-101/what-is-phishing-email).",web_fallback
+2026-12-08T13:02:53+05:30,Raja,How long will it take to delete my account?,"According to [Google Help](https://support.google.com/accounts/answer/32046?hl=en-na), you can delete your Google account at any time, but it is not specified how long it takes for the deletion to be fully processed. However, a related [Google Account Community thread](https://support.google.com/accounts/thread/169832848/how-long-does-it-take-google-to-permanently-delete-an-account-and-all-data-like-photos-etc?hl=en) suggests there may be a period during which the deletion process occurs, although exact timing is unclear. On the other hand, [Facebook's Help Center](https://www.facebook.com/help/154908788002686/ENGLISH/) states that they ""delay deletion a few days after it's been requested"" and that the deletion request is canceled if the user logs back into their account during this time. Thus, the timing for account deletion can differ between platforms, and it's advisable to check specific policies for the service in question.",web_fallback
+2026-12-08T13:06:28+05:30,Ram,what is the customer service available time,"Support is available Monday through Friday, 09:00–18:00 India Standard Time, excluding public holidays. Requests received outside these hours are queued for the next business day.",company_policy
+2026-12-08T13:07:31+05:30,Gopi,"I was charged twice 10 days ago, what should i do ?","If you have been charged twice, you should first verify the nature of the charges. Sometimes, one of the charges could be a pending hold that will disappear once the transaction settles. If both charges are completed, follow these steps:
+
+1. **Contact the Merchant**: Reach out to the merchant who processed the charge. They may help resolve the issue directly.
+   
+2. **Involve Your Bank**: If the merchant does not resolve the duplicate charge, contact your bank or card issuer. Provide them with all relevant documentation.
+
+3. **Filing a Complaint**: You can file a written complaint with both the merchant and your bank if necessary. Regulations often allow for challenges of unauthorized transactions up to 13 months after the event.
+
+For more detailed guidance, you can refer to the following links:
+- [Charged Twice by the Same Merchant? How to Fix It](https://www.mymoneyleak.com/blog/charged-twice-by-the-same-merchant-heres-every-reason-it-happens-and-how-to-get-your-money-back)
+- [What to do if you are charged twice on your card or account](https://tecnobits.com/en/What-to-do-if-you-are-charged-twice-on-your-card/)",web_fallback

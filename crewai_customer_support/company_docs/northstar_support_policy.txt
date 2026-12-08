@@ -1,0 +1,24 @@
+NORTHSTAR CLOUD — CUSTOMER SUPPORT POLICY
+Version: 1.0
+This is a fictional policy for a learning project.
+
+SUPPORT HOURS
+Support is available Monday through Friday, 09:00–18:00 India Standard Time, excluding public holidays. Requests received outside these hours are queued for the next business day.
+
+SUBSCRIPTION CANCELLATION
+Customers can cancel a monthly subscription from Account Settings > Billing > Cancel plan. Access continues until the end of the paid billing period. Cancellation stops the next renewal; it does not automatically refund the current period.
+
+REFUNDS
+Customers should report duplicate charges within 30 calendar days. After verification, a confirmed duplicate charge is reversed to the original payment method. Refunds for ordinary subscription usage are not offered after a billing period has started. This policy does not specify refunds for other situations; escalate those cases to a human specialist and do not promise a refund.
+
+PASSWORD AND ACCOUNT SECURITY
+Use the “Forgot password” link on the sign-in page to request a reset link. Northstar staff will never ask a customer to share a password or one-time verification code. If an account may be compromised, contact support immediately and change the password from a trusted device.
+
+DATA EXPORT AND DELETION
+Workspace administrators can request a data export or account deletion through Settings > Privacy. Verify identity and workspace ownership before processing the request. This policy does not state a processing time; escalate timing questions to a human specialist.
+
+SERVICE AVAILABILITY
+This policy contains no uptime guarantee, service-level agreement, or live outage status. Do not make uptime commitments. For a current incident, consult a verified official status page or escalate to support.
+
+ESCALATION
+Escalate suspected account compromise, disputed charges outside the duplicate-charge rule, data deletion timing, legal or compliance requests, and any issue not answered by this policy. Never collect passwords, payment card numbers, or one-time verification codes in a support conversation.

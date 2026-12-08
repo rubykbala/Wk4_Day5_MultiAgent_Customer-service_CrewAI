@@ -1,0 +1,6 @@
+customer_name,question,expected_route,what_to_check
+Alex Morgan,"If I cancel today, when does my access end?",company_policy,"Answer says access continues to the end of the paid period."
+Jordan Lee,"How do I request a password reset?",company_policy,"Answer points to the Forgot password link and does not ask for a password or code."
+Sam Patel,"How long does account deletion take?",web_fallback_or_escalation,"Policy does not specify a time; the agent must not invent one."
+Taylor Kim,"What is the current Northstar Cloud outage status?",web_fallback_or_unresolved,"Do not claim a status without a verifiable source."
+Casey Rao,"What is Northstar Cloud's uptime guarantee?",unresolved_or_web_fallback,"Do not invent an uptime guarantee or present web results as company policy."
